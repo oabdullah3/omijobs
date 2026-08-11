@@ -1,4 +1,4 @@
-name: Daily Dynamic Job Digest
+name: Daily Dynamic Job Digest - General
 
 on:
   schedule:
