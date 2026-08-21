@@ -11,27 +11,27 @@
     "enabled": ["linkedin", "jobsdb", "gradconnection", "efinancialcareers", "ctgoodjobs"],
     "config": {
       "linkedin": {
-        "location": null,
+        "location": "Hong Kong",
         "maxRounds": 5,
-        "maxOffset": null,
+        "maxOffset": 100,
         "delayMs": 1500,
         "detailConcurrency": 2,
         "detailDelayMs": 1200
       },
       "jobsdb": {
-        "location": null,
+        "location": "Hong Kong",
         "posted_within_days": null,
         "employment_type": null,
         "sort": null,
         "siteKey": "HK-Main"
       },
       "gradconnection": {
-        "location": null,
+        "location": "Hong Kong",
         "employment_type": null,
         "country": "hk"
       },
       "efinancialcareers": {
-        "location": null,
+        "location": "Hong Kong",
         "posted_within_days": null,
         "employment_type": null,
         "seniority": null,
