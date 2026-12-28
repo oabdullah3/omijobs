@@ -62,6 +62,7 @@ function mockFetch(opts: { detail?: () => Response } = {}) {
 }
 
 afterEach(() => {
+  vi.useRealTimers();
   vi.unstubAllGlobals();
 });
 
@@ -128,6 +129,7 @@ describe("parseDetail", () => {
 
 describe("ctGoodJobsAdapter", () => {
   it("bootstraps a visitor id, sweeps pages from jobsTotal, dedups by jobId, enriches", async () => {
+    vi.setSystemTime("2026-08-20T00:00:00Z"); // the fixture jobs were still open on this date
     const state = mockFetch();
     const result = await ctGoodJobsAdapter.run({ input: { query: "finance" }, env: {}, config: { ...FAST } });
     expect(state.vidCalls).toBe(1);

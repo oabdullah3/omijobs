@@ -62,6 +62,7 @@ function mockFetch() {
 }
 
 afterEach(() => {
+  vi.useRealTimers();
   vi.unstubAllGlobals();
 });
 
@@ -118,6 +119,7 @@ describe("parseApply", () => {
 
 describe("eFinancialCareersAdapter", () => {
   it("sweeps pages from totalResults, dedups by jobId, fetches apply URLs for external jobs", async () => {
+    vi.setSystemTime("2026-08-20T00:00:00Z"); // the fixture jobs were still open on this date
     const state = mockFetch();
     const result = await eFinancialCareersAdapter.run({ input: { query: "finance" }, env: {}, config: { ...FAST } });
     expect(result.meta?.totalCount).toBe(400);
