@@ -1,5 +1,0 @@
-playwright
-ddgs
-openai
-pydantic
-python-dotenv

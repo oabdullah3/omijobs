@@ -203,3 +203,7 @@ omijobs cron <command>          Manage scheduled runs and the gateway
 
 Any command accepts --help.
 ```
+
+## License
+
+[MIT](LICENSE)
